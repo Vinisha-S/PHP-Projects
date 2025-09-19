@@ -1,0 +1,72 @@
+/* style.css */
+
+/* Background styling */
+body { 
+    background-image: url('images/abcd.jpg');
+    background-size: cover;           /* Fills the entire area */
+    background-position: center;      /* Centers the image */
+    background-repeat: no-repeat;     /* Prevents tiling */
+    background-attachment: fixed;     /* Fixes image while scrolling */
+
+
+    font-family: Arial, sans-serif;
+    color: #fff;                   /* Set default text color to contrast with the background */
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Container styling for readability */
+.container {
+    background: rgba(0, 0, 0, 0.6); /* Semi-transparent background for readability */
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3); /* Adds a shadow for depth */
+    max-width: 600px;
+    margin-top: 50px;
+    text-align: center;
+    width: 90%;
+}
+
+/* Course card styling */
+.course {
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 20px;
+    margin: 15px 0;
+    background: rgba(255, 255, 255, 0.1); /* Light transparent background */
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2); /* Subtle shadow for depth */
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.course:hover {
+    transform: scale(1.05); /* Slight zoom on hover */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4); /* Enhance shadow on hover */
+}
+
+/* Button styling */
+.enroll-btn, .register-btn, .back-link {
+    color: white;
+    background-color: #28a745;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 6px;
+    display: inline-block;
+    margin-top: 12px;
+    font-weight: bold;
+    transition: background-color 0.2s ease;
+}
+
+.enroll-btn:hover, .register-btn:hover, .back-link:hover {
+    background-color: black;
+}
+
+.register-btn { background-color: green; }
+.register-btn:hover { background-color: black; }
+
+.back-link { 
+    background-color: green; }
+.back-link:hover { 
+    background-color: black; }
